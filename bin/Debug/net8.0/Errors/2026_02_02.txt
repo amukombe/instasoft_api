@@ -1,0 +1,80 @@
+
+Log Entry : 
+02/02/2026 00:50:40
+Error Message: METHOD: SaveUser Email: judebwayo@gmail.com DATE TIME: 02/02/2026 12:50:39 AM EXCEPTION: CREATE_FAILED
+____________________________________________________________________
+
+Log Entry : 
+02/02/2026 15:35:31
+Error Message: SQL ERROR 50000: Email already exists
+Violation of UNIQUE KEY constraint 'UQ__Users__A9D10534E5A47A13'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (judebwayo@gmail.com).
+____________________________________________________________________
+
+Log Entry : 
+02/02/2026 15:35:34
+Error Message: METHOD: SaveUser Email: judebwayo@gmail.com DATE TIME: 02/02/2026 3:35:34 PM EXCEPTION: Email already exists
+Violation of UNIQUE KEY constraint 'UQ__Users__A9D10534E5A47A13'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (judebwayo@gmail.com).
+____________________________________________________________________
+
+Log Entry : 
+02/02/2026 15:38:18
+Error Message: SQL ERROR 50000: Email already exists
+Violation of UNIQUE KEY constraint 'UQ__Users__A9D10534E5A47A13'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (judebwayo@gmail.com).
+____________________________________________________________________
+
+Log Entry : 
+02/02/2026 15:38:20
+Error Message: METHOD: SaveUser Email: judebwayo@gmail.com DATE TIME: 02/02/2026 3:38:19 PM EXCEPTION: Email already exists
+Violation of UNIQUE KEY constraint 'UQ__Users__A9D10534E5A47A13'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (judebwayo@gmail.com).
+____________________________________________________________________
+
+Log Entry : 
+02/02/2026 15:39:18
+Error Message: SQL ERROR 50000: Email already exists
+Violation of UNIQUE KEY constraint 'UQ__Users__A9D10534E5A47A13'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (judebwayo@gmail.com).
+____________________________________________________________________
+
+Log Entry : 
+02/02/2026 15:39:18
+Error Message: METHOD: SaveUser Email: judebwayo@gmail.com DATE TIME: 02/02/2026 3:39:18 PM EXCEPTION: Email already exists
+Violation of UNIQUE KEY constraint 'UQ__Users__A9D10534E5A47A13'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (judebwayo@gmail.com).
+____________________________________________________________________
+
+Log Entry : 
+02/02/2026 15:42:36
+Error Message: SQL ERROR 50000: Email already exists
+Violation of UNIQUE KEY constraint 'UQ__Users__A9D10534E5A47A13'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (judebwayo@gmail.com).
+____________________________________________________________________
+
+Log Entry : 
+02/02/2026 15:42:36
+Error Message: METHOD: SaveUser Email: judebwayo@gmail.com DATE TIME: 02/02/2026 3:42:36 PM EXCEPTION: Email already exists
+Violation of UNIQUE KEY constraint 'UQ__Users__A9D10534E5A47A13'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (judebwayo@gmail.com).
+____________________________________________________________________
+
+Log Entry : 
+02/02/2026 15:53:14
+Error Message: SQL ERROR 50000: Email already exists
+Violation of UNIQUE KEY constraint 'UQ__Users__A9D10534E5A47A13'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (judebwayo@gmail.com).
+____________________________________________________________________
+
+Log Entry : 
+02/02/2026 15:53:14
+Error Message: METHOD: SaveUser Email: judebwayo@gmail.com DATE TIME: 02/02/2026 3:53:14 PM EXCEPTION: Email already exists
+Violation of UNIQUE KEY constraint 'UQ__Users__A9D10534E5A47A13'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (judebwayo@gmail.com).
+____________________________________________________________________
+
+Log Entry : 
+02/02/2026 16:00:02
+Error Message: METHOD: SaveUser Email: judebwayo@gmail.com DATE TIME: 02/02/2026 4:00:02 PM EXCEPTION: Invalid attempt to read when no data is present.
+____________________________________________________________________
+
+Log Entry : 
+02/02/2026 16:30:11
+Error Message: METHOD: SaveUser Email: judebwayo@gmail.com DATE TIME: 02/02/2026 4:30:11 PM EXCEPTION: WalletId
+____________________________________________________________________
+
+Log Entry : 
+02/02/2026 16:31:48
+Error Message: METHOD: SaveUser Email: judebwayo@gmail.com DATE TIME: 02/02/2026 4:31:48 PM EXCEPTION: CREATE_FAILED
+____________________________________________________________________

@@ -1,0 +1,54 @@
+
+Log Entry : 
+02/11/2026 17:41:14
+Error Message: SQL ERROR 50000: Email already exists
+Phone Number already exists
+Violation of UNIQUE KEY constraint 'UQ__Users__A9D10534E5A47A13'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (judebwayo@gmail.com).
+____________________________________________________________________
+
+Log Entry : 
+02/11/2026 17:41:14
+Error Message: METHOD: SaveUser Email: judebwayo@gmail.com DATE TIME: 11/02/2026 5:41:14 PM EXCEPTION: Email already exists
+Phone Number already exists
+Violation of UNIQUE KEY constraint 'UQ__Users__A9D10534E5A47A13'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (judebwayo@gmail.com).
+____________________________________________________________________
+
+Log Entry : 
+02/11/2026 17:41:35
+Error Message: SQL ERROR 50000: Email already exists
+Phone Number already exists
+Violation of UNIQUE KEY constraint 'UQ__Users__A9D10534E5A47A13'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (bwayojude@gmail.com).
+____________________________________________________________________
+
+Log Entry : 
+02/11/2026 17:41:35
+Error Message: METHOD: SaveUser Email: bwayojude@gmail.com DATE TIME: 11/02/2026 5:41:35 PM EXCEPTION: Email already exists
+Phone Number already exists
+Violation of UNIQUE KEY constraint 'UQ__Users__A9D10534E5A47A13'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (bwayojude@gmail.com).
+____________________________________________________________________
+
+Log Entry : 
+02/11/2026 17:59:28
+Error Message: SQL ERROR 50000: Email already exists
+Phone Number already exists
+Violation of UNIQUE KEY constraint 'UQ__Users__A9D10534E5A47A13'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (judebwayo@gmail.com).
+____________________________________________________________________
+
+Log Entry : 
+02/11/2026 17:59:28
+Error Message: METHOD: SaveUser Email: judebwayo@gmail.com DATE TIME: 11/02/2026 5:59:28 PM EXCEPTION: Email already exists
+Phone Number already exists
+Violation of UNIQUE KEY constraint 'UQ__Users__A9D10534E5A47A13'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (judebwayo@gmail.com).
+____________________________________________________________________
+
+Log Entry : 
+02/11/2026 17:59:48
+Error Message: SQL ERROR 50000: Phone Number already exists
+Violation of UNIQUE KEY constraint 'UQ__Users__85FB4E38996A81A0'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (256781863118).
+____________________________________________________________________
+
+Log Entry : 
+02/11/2026 17:59:48
+Error Message: METHOD: SaveUser Email: testbwayo@gmail.com DATE TIME: 11/02/2026 5:59:48 PM EXCEPTION: Phone Number already exists
+Violation of UNIQUE KEY constraint 'UQ__Users__85FB4E38996A81A0'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (256781863118).
+____________________________________________________________________

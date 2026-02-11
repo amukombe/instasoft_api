@@ -1,0 +1,453 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Work\\PaymentsAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\controllers\\walletcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:controllers\\walletcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\businesslogic\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\businesslogic\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\businesslogic\\processpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\businesslogic\\processpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\apiresponses\\transstatusresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\apiresponses\\transstatusresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\classes\\party.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\classes\\party.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\classes\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\classes\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\dtos\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\dtos\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\businesslogic\\walletservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\businesslogic\\walletservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\businesslogic\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\businesslogic\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\interfaces\\iwalletservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:interfaces\\iwalletservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\dtos\\momodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\dtos\\momodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\models\\tranresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\models\\tranresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\models\\momorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\models\\momorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\dtos\\resetuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\dtos\\resetuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\mappers\\momomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\mappers\\momomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\businesslogic\\mtnconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\businesslogic\\mtnconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\businesslogic\\momoenvironment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\businesslogic\\momoenvironment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\apiresponses\\createtokenresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\apiresponses\\createtokenresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\apiresponses\\createapikeyresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\apiresponses\\createapikeyresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\paymentsapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:paymentsapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|c:\\work\\paymentsapi\\shared\\dtos\\dashboarddtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E31D7BF-94E1-49C7-9E83-A6190A0CA3FA}|PaymentsAPI.csproj|solutionrelative:shared\\dtos\\dashboarddtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAArwFgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T12:11:56.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\BusinessLogic\\UserService.cs",
+              "RelativeDocumentMoniker": "Shared\\BusinessLogic\\UserService.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\BusinessLogic\\UserService.cs",
+              "RelativeToolTip": "Shared\\BusinessLogic\\UserService.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAArwGsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:43:36.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PaymentsController.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAnwGQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T12:35:14.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProcessPayment.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\BusinessLogic\\ProcessPayment.cs",
+              "RelativeDocumentMoniker": "Shared\\BusinessLogic\\ProcessPayment.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\BusinessLogic\\ProcessPayment.cs",
+              "RelativeToolTip": "Shared\\BusinessLogic\\ProcessPayment.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAArwDwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T10:05:49.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WalletController.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Controllers\\WalletController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WalletController.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Controllers\\WalletController.cs",
+              "RelativeToolTip": "Controllers\\WalletController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAApwBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T14:12:48.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TransStatusResponse.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\ApiResponses\\TransStatusResponse.cs",
+              "RelativeDocumentMoniker": "Shared\\ApiResponses\\TransStatusResponse.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\ApiResponses\\TransStatusResponse.cs",
+              "RelativeToolTip": "Shared\\ApiResponses\\TransStatusResponse.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:05:21.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Party.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\Classes\\Party.cs",
+              "RelativeDocumentMoniker": "Shared\\Classes\\Party.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\Classes\\Party.cs",
+              "RelativeToolTip": "Shared\\Classes\\Party.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T14:47:12.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAhwBkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-27T15:21:17.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAjwB4AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T12:12:36.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\Dtos\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "Shared\\Dtos\\LoginResponse.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\Dtos\\LoginResponse.cs",
+              "RelativeToolTip": "Shared\\Dtos\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T18:16:09.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "JwtTokenGenerator.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\Classes\\JwtTokenGenerator.cs",
+              "RelativeDocumentMoniker": "Shared\\Classes\\JwtTokenGenerator.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\Classes\\JwtTokenGenerator.cs",
+              "RelativeToolTip": "Shared\\Classes\\JwtTokenGenerator.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAnwBoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T14:01:16.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAArwBsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T12:22:12.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WalletService.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\BusinessLogic\\WalletService.cs",
+              "RelativeDocumentMoniker": "Shared\\BusinessLogic\\WalletService.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\BusinessLogic\\WalletService.cs",
+              "RelativeToolTip": "Shared\\BusinessLogic\\WalletService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAtwCwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T14:20:50.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TransactionService.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\BusinessLogic\\TransactionService.cs",
+              "RelativeDocumentMoniker": "Shared\\BusinessLogic\\TransactionService.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\BusinessLogic\\TransactionService.cs",
+              "RelativeToolTip": "Shared\\BusinessLogic\\TransactionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T14:24:23.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IWalletService.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Interfaces\\IWalletService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IWalletService.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Interfaces\\IWalletService.cs",
+              "RelativeToolTip": "Interfaces\\IWalletService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T14:19:42.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\Classes\\User.cs",
+              "RelativeDocumentMoniker": "Shared\\Classes\\User.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\Classes\\User.cs",
+              "RelativeToolTip": "Shared\\Classes\\User.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAnwGQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T18:16:23.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MomoDto.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\Dtos\\MomoDto.cs",
+              "RelativeDocumentMoniker": "Shared\\Dtos\\MomoDto.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\Dtos\\MomoDto.cs",
+              "RelativeToolTip": "Shared\\Dtos\\MomoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T14:41:58.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TranResponse.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\Models\\TranResponse.cs",
+              "RelativeDocumentMoniker": "Shared\\Models\\TranResponse.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\Models\\TranResponse.cs",
+              "RelativeToolTip": "Shared\\Models\\TranResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T06:48:35.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MomoRequest.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\Models\\MomoRequest.cs",
+              "RelativeDocumentMoniker": "Shared\\Models\\MomoRequest.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\Models\\MomoRequest.cs",
+              "RelativeToolTip": "Shared\\Models\\MomoRequest.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T14:32:32.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ResetUserDto.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\Dtos\\ResetUserDto.cs",
+              "RelativeDocumentMoniker": "Shared\\Dtos\\ResetUserDto.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\Dtos\\ResetUserDto.cs",
+              "RelativeToolTip": "Shared\\Dtos\\ResetUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T17:22:36.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MomoMapper.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\Mappers\\MomoMapper.cs",
+              "RelativeDocumentMoniker": "Shared\\Mappers\\MomoMapper.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\Mappers\\MomoMapper.cs",
+              "RelativeToolTip": "Shared\\Mappers\\MomoMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T14:44:08.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MTNConfig.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\BusinessLogic\\MTNConfig.cs",
+              "RelativeDocumentMoniker": "Shared\\BusinessLogic\\MTNConfig.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\BusinessLogic\\MTNConfig.cs",
+              "RelativeToolTip": "Shared\\BusinessLogic\\MTNConfig.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAIAzwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T09:45:53.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MomoEnvironment.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\BusinessLogic\\MomoEnvironment.cs",
+              "RelativeDocumentMoniker": "Shared\\BusinessLogic\\MomoEnvironment.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\BusinessLogic\\MomoEnvironment.cs",
+              "RelativeToolTip": "Shared\\BusinessLogic\\MomoEnvironment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T09:49:00.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CreateTokenResponse.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\ApiResponses\\CreateTokenResponse.cs",
+              "RelativeDocumentMoniker": "Shared\\ApiResponses\\CreateTokenResponse.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\ApiResponses\\CreateTokenResponse.cs",
+              "RelativeToolTip": "Shared\\ApiResponses\\CreateTokenResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T16:39:21.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CreateApiKeyResponse.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\ApiResponses\\CreateApiKeyResponse.cs",
+              "RelativeDocumentMoniker": "Shared\\ApiResponses\\CreateApiKeyResponse.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\ApiResponses\\CreateApiKeyResponse.cs",
+              "RelativeToolTip": "Shared\\ApiResponses\\CreateApiKeyResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T16:18:33.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DashboardDtos.cs",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\Shared\\Dtos\\DashboardDtos.cs",
+              "RelativeDocumentMoniker": "Shared\\Dtos\\DashboardDtos.cs",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\Shared\\Dtos\\DashboardDtos.cs",
+              "RelativeToolTip": "Shared\\Dtos\\DashboardDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T12:31:09.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PaymentsAPI.csproj",
+              "DocumentMoniker": "C:\\Work\\PaymentsAPI\\PaymentsAPI.csproj",
+              "RelativeDocumentMoniker": "PaymentsAPI.csproj",
+              "ToolTip": "C:\\Work\\PaymentsAPI\\PaymentsAPI.csproj",
+              "RelativeToolTip": "PaymentsAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-11T12:26:59.265Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
