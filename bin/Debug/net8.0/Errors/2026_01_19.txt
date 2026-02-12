@@ -1,0 +1,10 @@
+
+Log Entry : 
+01/19/2026 13:41:24
+Error Message: SQL ERROR -2146893019: A connection was successfully established with the server, but then an error occurred during the login process. (provider: SSL Provider, error: 0 - The certificate chain was issued by an authority that is not trusted.)
+____________________________________________________________________
+
+Log Entry : 
+01/19/2026 13:49:17
+Error Message: SQL ERROR 208: Invalid object name 'Users'.
+____________________________________________________________________

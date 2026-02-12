@@ -1,0 +1,6 @@
+
+Log Entry : 
+01/21/2026 09:54:26
+Error Message: METHOD: SaveRequestLog RequestId:c8cdb569-c509-40a3-af8e-4498788fedc9 EX:Cannot insert the value NULL into column 'Response', table 'PaymentsDemo.dbo.RequestResponse'; column does not allow nulls. INSERT fails.
+The statement has been terminated.
+____________________________________________________________________
