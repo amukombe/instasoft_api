@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PaymentsAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a2be544d091e824d086dbffab37e7ddc4327fea5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6640af0e085402f0859936d25ce83f504179d190")]
 [assembly: System.Reflection.AssemblyProductAttribute("PaymentsAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PaymentsAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

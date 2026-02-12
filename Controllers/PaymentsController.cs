@@ -61,20 +61,25 @@ namespace PaymentsAPI.Controllers
             }
         }
 
+        [Authorize]
         [HttpPost("Deposit")]
         public async Task<IActionResult> Transfer([FromBody] MomoDto dto)
         {
+            if (dto == null)
+                return BadRequest("Payload is required");
             if (dto.Amount <= 0)
                 return BadRequest("Amount must be greater than zero");
 
             if (string.IsNullOrWhiteSpace(dto.PhoneNumber))
                 return BadRequest("Phone number is required");
+            var wid = User.FindFirst("walletid")?.Value;
+            if (string.IsNullOrWhiteSpace(wid))
+                return Unauthorized("Wallet not authenticated");
             try
             {
                 var req = MomoMapper.ToProviderRequest(dto);
 
-                // TODO: integrate MTN/Airtel/bank API here later
-                TranResponse result = await processMayment.RequestToPay("WT0011", req.Amount, "EUR", "XX",
+                TranResponse result = await processMayment.Transfer(wid, req.Amount, "EUR", "YY",
                         new Party(dto.PhoneNumber, PartyIdType.Msisdn), "MM", "DD");
 
                 return Ok(new
@@ -96,15 +101,28 @@ namespace PaymentsAPI.Controllers
           
         }
 
-        [HttpGet("GetTransactionStatus/{requestid}")]
-        public async Task<IActionResult> GetTransactionStatus([FromRoute] string requestid)
+        [HttpGet("GetCollectionTransactionStatus/{requestid}")]
+        public async Task<IActionResult> GetCollectionTransactionStatus([FromRoute] string requestid)
         {
             if (string.IsNullOrWhiteSpace(requestid))
             {
                 return BadRequest("requestid is required");
             }
 
-            var transaction = await processMayment.GetTransactionStatus(requestid);
+            var transaction = await processMayment.GetCollectionTransactionStatus(requestid);
+
+            return Ok(transaction);
+        }
+
+        [HttpGet("GetDisburbsementTransactionStatus/{requestid}")]
+        public async Task<IActionResult> GetDisburbsementTransactionStatus([FromRoute] string requestid)
+        {
+            if (string.IsNullOrWhiteSpace(requestid))
+            {
+                return BadRequest("requestid is required");
+            }
+
+            var transaction = await processMayment.GetDisburbsementTransactionStatus(requestid);
 
             return Ok(transaction);
         }

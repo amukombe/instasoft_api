@@ -134,7 +134,29 @@
         }
       }
     },
-    "/api/Payments/GetTransactionStatus/{requestid}": {
+    "/api/Payments/GetCollectionTransactionStatus/{requestid}": {
+      "get": {
+        "tags": [
+          "Payments"
+        ],
+        "parameters": [
+          {
+            "name": "requestid",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Payments/GetDisburbsementTransactionStatus/{requestid}": {
       "get": {
         "tags": [
           "Payments"

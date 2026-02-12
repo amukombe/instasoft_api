@@ -75,7 +75,7 @@ namespace PaymentsAPI.Shared.BusinessLogic
 
             request.Headers.Add("X-Reference-Id", tran.TransactionId.ToString());
             request.Headers.Add("X-Target-Environment", MomoEnvironment.sandbox.ToString());
-            request.Headers.Add("Ocp-Apim-Subscription-Key", _settings.SubscriptionKey);
+            request.Headers.Add("Ocp-Apim-Subscription-Key", _settings.Collection_SubscriptionKey);
 
             if (callbackUrl != null)
             {
@@ -102,24 +102,39 @@ namespace PaymentsAPI.Shared.BusinessLogic
             return tranresp;
         }
 
-        public async Task<Guid>Transfer(decimal amount, string currency, string externalId,Party payer, string payerMessage, string payeeNote, Uri callbackUrl = null)
+        public async Task<TranResponse> Transfer(string walletid, decimal amount, string currency, string externalId,
+     Party payee, string payerMessage, string payeeNote, Uri callbackUrl = null)
         {
-            // 1️⃣ Generate reference ID
-            var referenceId = Guid.NewGuid();
-
-            // 2️⃣ Create access token internally
-            var accessToken = await CreateToken();
-
-            // 3️⃣ Build transaction body (UNCHANGED)
+            Transaction tran = new Transaction();
+            tran.TransactionId = Guid.NewGuid().ToString();
+            tran.MerchantId = "Main001";
+            tran.WalletId = walletid;
+            tran.FromAccount =walletid;
+            tran.Phone = payee.partyId;
+            tran.TranType = TransactionType.W2T.ToString();
+            tran.Amount = amount;
+            tran.ToAccount = payee.partyId;
+            tran.CurrencyCode = currency;
+            tran.TranCharge = 50;
+            tran.PaymentType = "W2T";
+            tran.FromNetwork = "";
+            tran.ToNetwork = "MTN";
+            SaveTranResp resp = transvc.SaveTransaction(tran);
+            if (resp.StatusCode != "01")
+                return new TranResponse { Status = resp.Status, StatusCode = resp.StatusCode };
             var transaction = new
             {
                 amount = amount.ToString(CultureInfo.InvariantCulture),
-                currency = currency,
-                externalId = externalId,
-                payer = payer,
-                payerMessage = payerMessage,
-                payeeNote = payeeNote
+                currency,
+                externalId,
+                payee,
+                payerMessage,
+                payeeNote
             };
+            var requestJson = JsonSerializer.Serialize(transaction);
+            transvc.SaveRequest(tran.TransactionId, "MTN_TRANSFER", requestJson);
+
+            var accessToken = await CreateToken();
 
             using var httpClient = new HttpClient
             {
@@ -134,9 +149,9 @@ namespace PaymentsAPI.Shared.BusinessLogic
             request.Headers.Authorization =
                 new AuthenticationHeaderValue("Bearer", accessToken);
 
-            request.Headers.Add("X-Reference-Id", referenceId.ToString());
+            request.Headers.Add("X-Reference-Id", tran.TransactionId.ToString());
             request.Headers.Add("X-Target-Environment", MomoEnvironment.sandbox.ToString());
-            request.Headers.Add("Ocp-Apim-Subscription-Key", _settings.SubscriptionKey);
+            request.Headers.Add("Ocp-Apim-Subscription-Key", _settings.DisBurs_SubscriptionKey);
 
             if (callbackUrl != null)
             {
@@ -150,16 +165,19 @@ namespace PaymentsAPI.Shared.BusinessLogic
             // 5️⃣ Send request
             var response = await httpClient.SendAsync(request);
             var responseContent = await response.Content.ReadAsStringAsync();
-
+            var responseToStore = $"HTTP {(int)response.StatusCode} {response.ReasonPhrase}\n{responseContent}";
+            transvc.SaveResponse(tran.TransactionId, responseToStore);
             if (!response.IsSuccessStatusCode)
             {
-                throw new HttpRequestException(
-                    $"RequestToPay failed. Status: {(int)response.StatusCode}, Response: {responseContent}"
-                );
+                transvc.UpdateTransactionStatus(tran.TransactionId, "FAILED", ((int)response.StatusCode).ToString());
+                //throw new HttpRequestException( $"RequestToPay failed. Status: {(int)response.StatusCode}, Response: {responseContent}");
+                return new TranResponse { Status = "FAILED", StatusCode = "105" };
             }
+            TranResponse tranresp = new TranResponse { Status = "PENDING", StatusCode = "01", TranRef = tran.TransactionId };
 
-            return referenceId;
+            return tranresp;
         }
+
 
         public async Task<string> CreateApiKeyAsync(string subscriptionKey)
         {
@@ -196,8 +214,8 @@ namespace PaymentsAPI.Shared.BusinessLogic
 
         public async Task<string> CreateToken()
         {
-            if (string.IsNullOrWhiteSpace(_settings.SubscriptionKey))
-                throw new ArgumentException("Subscription key is required.", nameof(_settings.SubscriptionKey));
+            if (string.IsNullOrWhiteSpace(_settings.Collection_SubscriptionKey))
+                throw new ArgumentException("Subscription key is required.", nameof(_settings.Collection_SubscriptionKey));
             if (string.IsNullOrWhiteSpace(_settings.UserId))
                 throw new ArgumentException("API User ID is required.", nameof(_settings.UserId));
 
@@ -207,7 +225,7 @@ namespace PaymentsAPI.Shared.BusinessLogic
             using var httpClient = new HttpClient();
 
             // Required header
-            httpClient.DefaultRequestHeaders.Add("Ocp-Apim-Subscription-Key", _settings.SubscriptionKey);
+            httpClient.DefaultRequestHeaders.Add("Ocp-Apim-Subscription-Key", _settings.Collection_SubscriptionKey);
 
             // Basic Auth → username = subscriptionKey, password = apiKey
             var credentials = Convert.ToBase64String(Encoding.UTF8.GetBytes($"{_settings.UserId}:{_settings.UserSecretKey}"));
@@ -239,10 +257,10 @@ namespace PaymentsAPI.Shared.BusinessLogic
             return tokenResponse.AccessToken;
         }
 
-        public async Task<TransStatusResponse> GetTransactionStatus(string requestid)
+        public async Task<TransStatusResponse> GetCollectionTransactionStatus(string requestid)
         {
-            if (string.IsNullOrWhiteSpace(_settings.SubscriptionKey))
-                throw new ArgumentException("Subscription key is required.", nameof(_settings.SubscriptionKey));
+            if (string.IsNullOrWhiteSpace(_settings.Collection_SubscriptionKey))
+                throw new ArgumentException("Subscription key is required.", nameof(_settings.Collection_SubscriptionKey));
             if (string.IsNullOrWhiteSpace(_settings.UserId))
                 throw new ArgumentException("API User ID is required.", nameof(_settings.UserId));
 
@@ -263,7 +281,7 @@ namespace PaymentsAPI.Shared.BusinessLogic
             request.Headers.Authorization = new AuthenticationHeaderValue("Bearer",accessToken);
 
             request.Headers.Add("X-Target-Environment", MomoEnvironment.sandbox.ToString());
-            request.Headers.Add("Ocp-Apim-Subscription-Key", _settings.SubscriptionKey);
+            request.Headers.Add("Ocp-Apim-Subscription-Key", _settings.Collection_SubscriptionKey);
             
             var response = await httpClient.SendAsync(request);
 
@@ -275,6 +293,45 @@ namespace PaymentsAPI.Shared.BusinessLogic
                 {
                     PropertyNameCaseInsensitive = true
                 });
+
+        }
+
+        public async Task<TransStatusResponse2> GetDisburbsementTransactionStatus(string requestid)
+        {
+            if (string.IsNullOrWhiteSpace(_settings.DisBurs_SubscriptionKey))
+                throw new ArgumentException("Subscription key is required.", nameof(_settings.DisBurs_SubscriptionKey));
+            if (string.IsNullOrWhiteSpace(_settings.UserId))
+                throw new ArgumentException("API User ID is required.", nameof(_settings.UserId));
+
+            if (string.IsNullOrWhiteSpace(_settings.UserSecretKey))
+                throw new ArgumentException("API key is required.", nameof(_settings.UserSecretKey));
+
+            var accessToken = await CreateToken();
+            if (string.IsNullOrWhiteSpace(accessToken))
+                throw new ArgumentException("Access Token is required.", nameof(_settings.UserSecretKey));
+            using var httpClient = new HttpClient
+            {
+                BaseAddress = new Uri(_settings.BaseUri)
+            };
+
+            var request = new HttpRequestMessage(HttpMethod.Get, $"/disbursement/v1_0/transfer/{requestid}");
+
+            // Required header
+            request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", accessToken);
+
+            request.Headers.Add("X-Target-Environment", MomoEnvironment.sandbox.ToString());
+            request.Headers.Add("Ocp-Apim-Subscription-Key", _settings.DisBurs_SubscriptionKey);
+
+            var response = await httpClient.SendAsync(request);
+
+            response.EnsureSuccessStatusCode();
+
+            var json = await response.Content.ReadAsStringAsync();
+
+            return JsonSerializer.Deserialize<TransStatusResponse2>(json, new JsonSerializerOptions
+            {
+                PropertyNameCaseInsensitive = true
+            });
 
         }
 

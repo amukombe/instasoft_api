@@ -83,8 +83,24 @@
   },
   {
     "ContainingType": "PaymentsAPI.Controllers.PaymentsController",
-    "Method": "GetTransactionStatus",
-    "RelativePath": "api/Payments/GetTransactionStatus/{requestid}",
+    "Method": "GetCollectionTransactionStatus",
+    "RelativePath": "api/Payments/GetCollectionTransactionStatus/{requestid}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "requestid",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PaymentsAPI.Controllers.PaymentsController",
+    "Method": "GetDisburbsementTransactionStatus",
+    "RelativePath": "api/Payments/GetDisburbsementTransactionStatus/{requestid}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
